@@ -39,21 +39,32 @@ export default function FAQPage() {
   return (
     <div className="space-y-24 py-8 font-sans">
       {/* 1. Page Header */}
-      <section className="relative overflow-hidden bg-gradient-luxury py-16 text-center border-b border-slate-100">
+      <section className="relative overflow-hidden bg-gradient-luxury py-12 lg:py-16 border-b border-slate-100">
         <div className="absolute top-10 left-10 h-64 w-64 rounded-full bg-teal-200/10 blur-3xl animate-pulse-subtle" />
         <div className="absolute bottom-5 right-10 h-64 w-64 rounded-full bg-sky-200/10 blur-3xl animate-float-slow" />
         
-        <div className="mx-auto max-w-4xl px-4 relative z-10 space-y-4">
-          <span className="inline-block rounded-full bg-teal-50 border border-teal-100 px-3.5 py-1.5 text-xs font-semibold text-teal-600">
-            Support Center
-          </span>
-          <h1 className="text-4xl sm:text-5xl font-black text-slate-950 font-outfit tracking-tight">
-            Frequently Asked <br />
-            <span className="text-gradient-teal-blue">Dental Questions</span>
-          </h1>
-          <p className="text-sm text-slate-500 max-w-xl mx-auto leading-relaxed">
-            Find answers to common questions about root canals, scaling, scheduling, and safety standards below.
-          </p>
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+            {/* Header Text */}
+            <div className="md:col-span-8 space-y-4 text-left">
+              <span className="inline-block rounded-full bg-teal-50 border border-teal-100 px-3.5 py-1.5 text-xs font-semibold text-teal-700">
+                Support Center
+              </span>
+              <h1 className="text-3xl sm:text-5xl font-black text-slate-950 font-outfit tracking-tight leading-tight">
+                Frequently Asked <br />
+                <span className="text-gradient-teal-blue">Dental Questions</span>
+              </h1>
+              <p className="text-xs sm:text-sm text-slate-500 max-w-xl leading-relaxed">
+                Find answers to common questions about root canals, scaling, scheduling, and safety standards below.
+              </p>
+            </div>
+            {/* Header Image */}
+            <div className="md:col-span-4 flex justify-center w-full">
+              <div className="relative w-full h-40 sm:h-48 rounded-3xl overflow-hidden border border-slate-200 shadow-md bg-slate-100">
+                <img src="/images/reception.png" alt="Total 32 FAQ Help Desk" className="w-full h-full object-cover" />
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 

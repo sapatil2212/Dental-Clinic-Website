@@ -169,23 +169,10 @@ export default function HomePage() {
                   </div>
                 </div>
 
-                {/* Main Tooth Illustration Vector */}
-                <svg className="w-52 h-52 text-teal-500" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M50 15C32 15 28 25 28 40C28 55 35 65 38 80C39.5 86 42 85 45 81C47.5 78 49 76 50 76C51 76 52.5 78 55 81C58 85 60.5 86 62 80C65 65 72 55 72 40C72 25 68 15 50 15Z" 
-                    fill="url(#toothGrad)" 
-                    stroke="#0d9488" 
-                    strokeWidth="2.5"
-                  />
-                  <path d="M42 30C46 27 54 27 58 30" stroke="white" strokeWidth="2.5" strokeLinecap="round" />
-                  <path d="M45 42C48 40 52 40 55 42" stroke="white" strokeWidth="2" strokeLinecap="round" />
-                  <defs>
-                    <linearGradient id="toothGrad" x1="50" y1="15" x2="50" y2="85" gradientUnits="userSpaceOnUse">
-                      <stop stopColor="#ffffff" />
-                      <stop offset="0.5" stopColor="#e0f2fe" />
-                      <stop offset="1" stopColor="#ccfb71" stopOpacity="0.3" />
-                    </linearGradient>
-                  </defs>
-                </svg>
+                {/* Real Hero Clinical Image */}
+                <div className="absolute inset-4 rounded-full overflow-hidden border border-teal-500/20">
+                  <img src="/images/hero.png" alt="Advanced Dental Implant Care" className="w-full h-full object-cover" />
+                </div>
               </div>
             </motion.div>
           </div>

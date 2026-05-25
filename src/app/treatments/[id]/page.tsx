@@ -103,7 +103,11 @@ export default function TreatmentDetailPage({ params }: { params: Promise<{ id: 
             </div>
 
             {/* Right Card Panel */}
-            <div className="lg:col-span-4 bg-white rounded-3xl border border-slate-100 p-6 shadow-xl space-y-4">
+            <div className="lg:col-span-4 bg-white rounded-3xl border border-slate-100 p-6 shadow-xl space-y-4 flex flex-col">
+              {/* Treatment clinical photo */}
+              <div className="relative w-full h-32 rounded-2xl overflow-hidden border border-slate-100 bg-slate-50 mb-2">
+                <img src="/images/treatments_banner.png" alt="Clinical Setup" className="w-full h-full object-cover" />
+              </div>
               <h3 className="text-xs font-bold text-slate-950 font-outfit uppercase tracking-wider border-b border-slate-50 pb-2">
                 Treatment Diagnostics
               </h3>

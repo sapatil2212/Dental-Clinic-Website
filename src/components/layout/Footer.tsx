@@ -51,7 +51,7 @@ export default function Footer() {
           </div>
 
           {/* Col 2: Treatments Links */}
-          <div className="lg:col-span-3 space-y-4">
+          <div className="lg:col-span-2 space-y-4">
             <h4 className="text-xs font-bold uppercase tracking-widest text-white border-b border-slate-900 pb-2">
               Treatments
             </h4>
@@ -72,7 +72,7 @@ export default function Footer() {
           </div>
 
           {/* Col 3: Business Hours */}
-          <div className="lg:col-span-2.5 space-y-4">
+          <div className="lg:col-span-3 space-y-4">
             <h4 className="text-xs font-bold uppercase tracking-widest text-white border-b border-slate-900 pb-2">
               Working Hours
             </h4>
@@ -89,7 +89,7 @@ export default function Footer() {
           </div>
 
           {/* Col 4: Contact details */}
-          <div className="lg:col-span-2.5 space-y-4">
+          <div className="lg:col-span-3 space-y-4">
             <h4 className="text-xs font-bold uppercase tracking-widest text-white border-b border-slate-900 pb-2">
               Get In Touch
             </h4>
